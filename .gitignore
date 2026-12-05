@@ -1,0 +1,9 @@
+# réglages personnels du programme
+config.json
+# compilation .NET
+bin/
+obj/
+*.exe
+# fichiers générés par les scripts 3D
+code/modeles_3d/sortie/
+__pycache__/

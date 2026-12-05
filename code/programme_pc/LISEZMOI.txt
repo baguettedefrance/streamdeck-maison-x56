@@ -1,0 +1,21 @@
+STREAMDECK MAISON - appli PC (version 0.3)
+==========================================
+
+Lancer : double-clic sur StreamdeckMaison.exe (ou clic gauche sur l'icône près de l'horloge).
+Au démarrage de Windows, l'appli se lance toute seule en arrière-plan, sans fenêtre.
+Clic droit sur l'icône : Pause / Lancer avec Windows / Quitter.
+
+Fenêtre de réglages (menu à gauche) :
+  - Potars : cible, couleur, nom, Détecter, Calibrer, lissage anti-sauts, zone morte,
+    courbe, inversion, notif de volume.
+  - Boutons : "Ajouter un bouton", appuie sur le switch, choisis l'action
+    (micro, son, couper une appli précise, lecture, pistes, sortie audio).
+  - Notifications : position, durée, taille, opacité ; pour chaque événement :
+    activé ou non, texte, couleur. {app} = nom de l'appli, {nom} = nom de la sortie.
+  - Général : démarrage avec Windows, pause, choix de la manette, dossier des réglages.
+
+Réglages enregistrés à chaque changement dans config.json (à côté de l'exe)
++ copie de secours dans %APPDATA%\StreamdeckMaison\config.json.
+
+Pour mettre à jour l'exe : clic droit sur l'icône > Quitter, puis remplacer le fichier.
+Code source : dossier "source" (C# .NET 10, WinForms).
