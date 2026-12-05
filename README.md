@@ -74,7 +74,7 @@ Le programme **Streamdeck maison** ([`code/programme_pc/`](code/programme_pc/)) 
 - affiche des notifications personnalisables (texte, couleur, position) ;
 - se lance avec Windows si tu veux.
 
-**Installation :** télécharge `StreamdeckMaison.exe` dans les [Releases](../../releases), double-clique. Il faut le **.NET 10 Desktop Runtime** (Windows te le propose si besoin). Les réglages sont enregistrés dans un `config.json` à côté de l'exe.
+**Installation :** pas encore d'exe téléchargeable, il arrivera quand le programme sera plus stable. En attendant, compile-le toi-même (voir ci-dessous). Il faut le **.NET 10** (SDK pour compiler, Desktop Runtime pour lancer). Les réglages sont enregistrés dans un `config.json` à côté de l'exe.
 
 **Compiler soi-même :** le code source est dans [`code/programme_pc/source/`](code/programme_pc/source/) (C# .NET 10, WinForms) :
 
@@ -119,7 +119,7 @@ Projet perso, non affilié à Logitech ni à Saitek. X56 est une marque de ses p
 Got a broken or unused **Logitech / Saitek X56 throttle**? This project reuses its **original USB board** (X56-0100IG, seen by Windows as a game controller), its **4 potentiometers** and **7 switches** to build a small desk box that controls your PC audio: per-app volume knobs, mic/sound mute buttons, media keys, and on-screen notifications. No microcontroller, no firmware.
 
 - `impression_3d/`: free STL files (test pieces V1–V3, final case, base and TPU feet), each with a preview image.
-- `code/programme_pc/`: Windows tray app (C# .NET 10). Download the exe from Releases.
+- `code/programme_pc/`: Windows tray app (C# .NET 10). No prebuilt exe yet: build it with `dotnet build -c Release`.
 - `code/modeles_3d/`: Python scripts (manifold3d) that generate the STLs, all dimensions at the top of each file.
 
 Code under MIT, 3D models and images under CC BY 4.0. Not affiliated with Logitech or Saitek.
